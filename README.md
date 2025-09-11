@@ -1,4 +1,4 @@
-# ✈️ FlightPredictor — Predictive Maintenance for Aircraft
+# ✈️ FlightPredictor: Predictive Maintenance for Aircraft
 
 ## 📌 Overview
 FlightPredictor is a machine learning prototype that predicts potential aircraft component failures **before they occur** using historical flight and maintenance data.  
